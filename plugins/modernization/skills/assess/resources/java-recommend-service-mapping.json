@@ -1,0 +1,520 @@
+{
+  "recommendations": [
+    {
+      "ruleId": "azure-message-queue-activemq-01000",
+      "dependency": "ActiveMQ Artemis",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus is a fully managed enterprise message broker that replaces ActiveMQ Artemis with built-in high availability and managed identity support."
+    },
+    {
+      "ruleId": "azure-message-queue-config-artemis-01000",
+      "dependency": "ActiveMQ Artemis",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus is a fully managed enterprise message broker that replaces ActiveMQ Artemis with built-in high availability and managed identity support."
+    },
+    {
+      "ruleId": "azure-message-queue-java-ee-rabbitmq-amqp-01000",
+      "dependency": "RabbitMQ (Java EE AMQP)",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus provides JMS API support, making it a seamless replacement for RabbitMQ in Java EE/Jakarta EE applications."
+    },
+    {
+      "ruleId": "azure-message-queue-amqp-02000",
+      "dependency": "RabbitMQ (AMQP)",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus replaces RabbitMQ with a fully managed messaging service supporting AMQP protocol, dead-letter queues, and managed identity."
+    },
+    {
+      "ruleId": "azure-message-queue-config-rabbitmq-01000",
+      "dependency": "RabbitMQ (AMQP)",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus replaces RabbitMQ with a fully managed messaging service supporting AMQP protocol, dead-letter queues, and managed identity."
+    },
+    {
+      "ruleId": "azure-message-queue-rabbitmq-01000",
+      "dependency": "RabbitMQ (AMQP)",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus replaces RabbitMQ with a fully managed messaging service supporting AMQP protocol, dead-letter queues, and managed identity."
+    },
+    {
+      "ruleId": "azure-message-queue-spring-jms-rabbitmq-01000",
+      "dependency": "RabbitMQ (Spring JMS)",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus provides JMS API compatibility, allowing Spring JMS applications to migrate from RabbitMQ with minimal code changes."
+    },
+    {
+      "ruleId": "azure-message-queue-ibm-jms-01000",
+      "dependency": "IBM MQ (JMS)",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus replaces IBM MQ with a fully managed cloud messaging service that supports JMS API via AMQP protocol."
+    },
+    {
+      "ruleId": "azure-aws-config-s3-03000",
+      "dependency": "AWS S3",
+      "recommendation": "Azure Blob Storage",
+      "rationale": "Azure Blob Storage provides scalable object storage as a direct replacement for AWS S3, with native Azure integration and managed identity support."
+    },
+    {
+      "ruleId": "azure-aws-config-s3-03001",
+      "dependency": "AWS S3",
+      "recommendation": "Azure Blob Storage",
+      "rationale": "Azure Blob Storage provides scalable object storage as a direct replacement for AWS S3, with native Azure integration and managed identity support."
+    },
+    {
+      "ruleId": "azure-aws-config-s3-03002",
+      "dependency": "AWS S3",
+      "recommendation": "Azure Blob Storage",
+      "rationale": "Azure Blob Storage provides scalable object storage as a direct replacement for AWS S3, with native Azure integration and managed identity support."
+    },
+    {
+      "ruleId": "azure-aws-config-secret-manager-05000",
+      "dependency": "AWS Secrets Manager",
+      "recommendation": "Azure Key Vault",
+      "rationale": "Azure Key Vault provides centralized secrets, keys, and certificate management with managed identity support, replacing AWS Secrets Manager."
+    },
+    {
+      "ruleId": "azure-aws-config-sqs-04000",
+      "dependency": "AWS SQS",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus replaces AWS SQS with enterprise-grade messaging featuring sessions, transactions, dead-letter queues, and managed identity."
+    },
+    {
+      "ruleId": "azure-aws-config-sqs-04001",
+      "dependency": "AWS SQS",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus replaces AWS SQS with enterprise-grade messaging featuring sessions, transactions, dead-letter queues, and managed identity."
+    },
+    {
+      "ruleId": "azure-aws-config-sqs-04002",
+      "dependency": "AWS SQS",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus replaces AWS SQS with enterprise-grade messaging featuring sessions, transactions, dead-letter queues, and managed identity."
+    },
+    {
+      "ruleId": "azure-aws-config-sqs-04003",
+      "dependency": "AWS SQS",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus replaces AWS SQS with enterprise-grade messaging featuring sessions, transactions, dead-letter queues, and managed identity."
+    },
+    {
+      "ruleId": "azure-aws-config-sqs-04004",
+      "dependency": "AWS SQS",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus replaces AWS SQS with enterprise-grade messaging featuring sessions, transactions, dead-letter queues, and managed identity."
+    },
+    {
+      "ruleId": "azure-cache-redis-01000",
+      "dependency": "Local Redis",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides a fully managed Redis instance with high availability, geo-replication, and managed identity authentication."
+    },
+    {
+      "ruleId": "embedded-cache-16000",
+      "dependency": "Local Redis",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides a fully managed Redis instance with high availability, geo-replication, and managed identity authentication."
+    },
+    {
+      "ruleId": "azure-database-config-mongodb-02000",
+      "dependency": "MongoDB",
+      "recommendation": "Azure Cosmos DB for MongoDB",
+      "rationale": "Azure Cosmos DB for MongoDB provides a fully managed, globally distributed database with MongoDB API compatibility and managed identity support."
+    },
+    {
+      "ruleId": "azure-database-microsoft-mongodb-05000",
+      "dependency": "MongoDB",
+      "recommendation": "Azure Cosmos DB for MongoDB",
+      "rationale": "Azure Cosmos DB for MongoDB provides a fully managed, globally distributed database with MongoDB API compatibility and managed identity support."
+    },
+    {
+      "ruleId": "azure-database-microsoft-cassandra-04000",
+      "dependency": "Cassandra",
+      "recommendation": "Azure Cosmos DB for Cassandra",
+      "rationale": "Azure Cosmos DB for Cassandra provides a fully managed, scalable database with Cassandra API compatibility and automatic scaling."
+    },
+    {
+      "ruleId": "azure-database-microsoft-mariadb-06000",
+      "dependency": "MariaDB",
+      "recommendation": "Azure Database for MariaDB",
+      "rationale": "Azure Database for MariaDB provides a fully managed database service with high availability, automated backups, and managed identity authentication."
+    },
+    {
+      "ruleId": "azure-database-microsoft-sql-03000",
+      "dependency": "SQL Server",
+      "recommendation": "Azure SQL Database",
+      "rationale": "Azure SQL Database provides a fully managed SQL Server experience with built-in intelligence, automatic tuning, and managed identity authentication."
+    },
+    {
+      "ruleId": "azure-database-mysql-01000",
+      "dependency": "MySQL",
+      "recommendation": "Azure Database for MySQL",
+      "rationale": "Azure Database for MySQL provides a fully managed MySQL service with high availability, automated backups, and managed identity authentication."
+    },
+    {
+      "ruleId": "azure-database-postgresql-02000",
+      "dependency": "PostgreSQL",
+      "recommendation": "Azure Database for PostgreSQL",
+      "rationale": "Azure Database for PostgreSQL provides a fully managed PostgreSQL service with high availability, intelligent performance, and managed identity."
+    },
+    {
+      "ruleId": "azure-database-microsoft-oracle-07000",
+      "dependency": "Oracle Database",
+      "recommendation": "Azure Database for PostgreSQL",
+      "rationale": "Azure Database for PostgreSQL is a modern, fully managed open-source alternative to Oracle with lower licensing costs and Azure-native integration."
+    },
+    {
+      "ruleId": "azure-keystore-certificates-01000",
+      "dependency": "Java KeyStore",
+      "recommendation": "Azure Key Vault",
+      "rationale": "Azure Key Vault provides secure, centralized certificate and key management with hardware security module backing, replacing local KeyStore files."
+    },
+    {
+      "ruleId": "azure-keystore-certificates-02000",
+      "dependency": "Java KeyStore",
+      "recommendation": "Azure Key Vault",
+      "rationale": "Azure Key Vault provides secure, centralized certificate and key management with hardware security module backing, replacing local KeyStore files."
+    },
+    {
+      "ruleId": "azure-password-01000",
+      "dependency": "Plaintext Credentials",
+      "recommendation": "Azure Key Vault with Managed Identity",
+      "rationale": "Storing credentials in Azure Key Vault with managed identity eliminates plaintext secrets from code, improving security and compliance."
+    },
+    {
+      "ruleId": "auth-00000",
+      "dependency": "On-Premises Authentication (SAML)",
+      "recommendation": "Microsoft Entra ID",
+      "rationale": "Microsoft Entra ID provides cloud-native identity management with modern protocols (OAuth 2.0, OIDC), replacing on-premises SAML authentication."
+    },
+    {
+      "ruleId": "auth-01000",
+      "dependency": "On-Premises Authentication (OpenSAML)",
+      "recommendation": "Microsoft Entra ID",
+      "rationale": "Microsoft Entra ID provides cloud-native identity management with modern protocols, replacing OpenSAML-based authentication."
+    },
+    {
+      "ruleId": "auth-02000",
+      "dependency": "On-Premises Authentication (Spring Security)",
+      "recommendation": "Microsoft Entra ID",
+      "rationale": "Microsoft Entra ID integrates with Spring Security via Azure AD Spring Boot Starter for cloud-native authentication and authorization."
+    },
+    {
+      "ruleId": "auth-03000",
+      "dependency": "On-Premises Authentication (OAuth2)",
+      "recommendation": "Microsoft Entra ID",
+      "rationale": "Microsoft Entra ID provides enterprise-grade OAuth 2.0 and OIDC support with centralized identity management for Azure deployments."
+    },
+    {
+      "ruleId": "auth-04000",
+      "dependency": "On-Premises Authentication (OpenID)",
+      "recommendation": "Microsoft Entra ID",
+      "rationale": "Microsoft Entra ID provides enterprise-grade OpenID Connect support with centralized identity management for Azure deployments."
+    },
+    {
+      "ruleId": "webform-auth-00000",
+      "dependency": "Web Form Authentication",
+      "recommendation": "Microsoft Entra ID",
+      "rationale": "Microsoft Entra ID replaces form-based authentication with modern, secure identity protocols including multi-factor authentication."
+    },
+    {
+      "ruleId": "java-ldap-to-msft-entra-id-01000",
+      "dependency": "LDAP Authentication",
+      "recommendation": "Microsoft Entra ID",
+      "rationale": "Microsoft Entra ID replaces on-premises LDAP with a cloud-native directory service supporting modern authentication protocols."
+    },
+    {
+      "ruleId": "azure-file-system-02000",
+      "dependency": "Local File System",
+      "recommendation": "Azure Storage File Share",
+      "rationale": "Azure Storage File Share provides managed, mountable file shares replacing local file system dependencies for cloud deployments."
+    },
+    {
+      "ruleId": "azure-file-system-03000",
+      "dependency": "Local File System",
+      "recommendation": "Azure Storage File Share",
+      "rationale": "Azure Storage File Share provides managed, mountable file shares replacing local file system dependencies for cloud deployments."
+    },
+    {
+      "ruleId": "local-storage-00001",
+      "dependency": "Local File System",
+      "recommendation": "Azure Storage File Share",
+      "rationale": "Azure Storage File Share provides managed, mountable file shares replacing local file system dependencies for cloud deployments."
+    },
+    {
+      "ruleId": "local-storage-00002",
+      "dependency": "Local File System",
+      "recommendation": "Azure Storage File Share",
+      "rationale": "Azure Storage File Share provides managed, mountable file shares replacing local file system dependencies for cloud deployments."
+    },
+    {
+      "ruleId": "local-storage-00003",
+      "dependency": "Local File System",
+      "recommendation": "Azure Storage File Share",
+      "rationale": "Azure Storage File Share provides managed, mountable file shares replacing local file system dependencies for cloud deployments."
+    },
+    {
+      "ruleId": "local-storage-00004",
+      "dependency": "Local File System",
+      "recommendation": "Azure Storage File Share",
+      "rationale": "Azure Storage File Share provides managed, mountable file shares replacing local file system dependencies for cloud deployments."
+    },
+    {
+      "ruleId": "local-storage-00005",
+      "dependency": "Local File System",
+      "recommendation": "Azure Storage File Share",
+      "rationale": "Azure Storage File Share provides managed, mountable file shares replacing local file system dependencies for cloud deployments."
+    },
+    {
+      "ruleId": "local-storage-00006",
+      "dependency": "Local File System",
+      "recommendation": "Azure Storage File Share",
+      "rationale": "Azure Storage File Share provides managed, mountable file shares replacing local file system dependencies for cloud deployments."
+    },
+    {
+      "ruleId": "mail-00000",
+      "dependency": "Javax Mail",
+      "recommendation": "Azure Communication Services Email",
+      "rationale": "Azure Communication Services Email provides scalable, reliable email delivery with tracking, replacing Javax Mail for Azure deployments."
+    },
+    {
+      "ruleId": "logging-0000",
+      "dependency": "File-Based Logging",
+      "recommendation": "Console Logging with Azure Monitor",
+      "rationale": "Console logging integrates with Azure Monitor for centralized log collection, replacing file-based logging that is not suitable for cloud-native apps."
+    },
+    {
+      "ruleId": "logging-0001",
+      "dependency": "File-Based Logging",
+      "recommendation": "Console Logging with Azure Monitor",
+      "rationale": "Console logging integrates with Azure Monitor for centralized log collection, replacing file-based logging that is not suitable for cloud-native apps."
+    },
+    {
+      "ruleId": "logging-0002",
+      "dependency": "File-Based Logging",
+      "recommendation": "Console Logging with Azure Monitor",
+      "rationale": "Console logging integrates with Azure Monitor for centralized log collection, replacing file-based logging that is not suitable for cloud-native apps."
+    },
+    {
+      "ruleId": "logging-0004",
+      "dependency": "Splunk Logging",
+      "recommendation": "Console Logging with Azure Monitor",
+      "rationale": "Azure Monitor provides centralized log aggregation and analysis, replacing Splunk with an Azure-native observability solution."
+    },
+    {
+      "ruleId": "embedded-cache-01000",
+      "dependency": "Ehcache",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides distributed caching with high availability, replacing Ehcache in-process cache that prevents horizontal scaling."
+    },
+    {
+      "ruleId": "embedded-cache-02000",
+      "dependency": "Oracle Coherence",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides a fully managed distributed cache, replacing Oracle Coherence with lower operational complexity."
+    },
+    {
+      "ruleId": "embedded-cache-03000",
+      "dependency": "Apache Commons JCS",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides distributed caching with high availability, replacing Apache Commons JCS in-process cache."
+    },
+    {
+      "ruleId": "embedded-cache-04000",
+      "dependency": "DynaCache",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides a fully managed distributed cache, replacing DynaCache with Azure-native integration and managed identity."
+    },
+    {
+      "ruleId": "embedded-cache-05000",
+      "dependency": "Embedded Cache",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis replaces embedded caches with a fully managed, distributed caching solution for cloud scalability."
+    },
+    {
+      "ruleId": "embedded-cache-06000",
+      "dependency": "Hazelcast",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides a fully managed distributed cache, replacing Hazelcast with simplified operations and Azure-native integration."
+    },
+    {
+      "ruleId": "embedded-cache-07000",
+      "dependency": "Apache Ignite",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides a fully managed distributed cache, replacing Apache Ignite with simplified operations and managed identity."
+    },
+    {
+      "ruleId": "embedded-cache-08000",
+      "dependency": "Infinispan",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides a fully managed distributed cache, replacing Infinispan with Azure-native integration and high availability."
+    },
+    {
+      "ruleId": "embedded-cache-09000",
+      "dependency": "JBoss Cache",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides a fully managed distributed cache, replacing JBoss Cache with modern cloud-native caching capabilities."
+    },
+    {
+      "ruleId": "embedded-cache-10000",
+      "dependency": "JCache (JSR-107)",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides a fully managed distributed cache that can be used via the Redisson JCache provider for JSR-107 compatibility."
+    },
+    {
+      "ruleId": "embedded-cache-11000",
+      "dependency": "Memcached",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides a fully managed distributed cache with richer features than Memcached, including persistence and pub/sub."
+    },
+    {
+      "ruleId": "embedded-cache-12000",
+      "dependency": "OSCache",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides a fully managed distributed cache, replacing the legacy OSCache with modern cloud-native caching."
+    },
+    {
+      "ruleId": "embedded-cache-13000",
+      "dependency": "ShiftOne Cache",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides a fully managed distributed cache, replacing ShiftOne with enterprise-grade caching capabilities."
+    },
+    {
+      "ruleId": "embedded-cache-14000",
+      "dependency": "Swarm Cache",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides a fully managed distributed cache, replacing Swarm Cache with high availability and geo-replication."
+    },
+    {
+      "ruleId": "embedded-cache-15000",
+      "dependency": "Spring Cache",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis integrates with Spring Cache abstraction via Spring Data Redis, providing managed distributed caching."
+    },
+    {
+      "ruleId": "clustering-00000",
+      "dependency": "HTTP Session (Local)",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis enables distributed session management, replacing local HTTP sessions that prevent horizontal scaling in cloud environments."
+    },
+    {
+      "ruleId": "session-00001",
+      "dependency": "HTTP Session (Local)",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis enables distributed session management, replacing local HTTP sessions that prevent horizontal scaling in cloud environments."
+    },
+    {
+      "ruleId": "google-pubsub-to-azure-service-bus-01000",
+      "dependency": "Google Pub/Sub",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus provides enterprise messaging with advanced features like sessions and dead-letter queues, replacing Google Pub/Sub for Azure migrations."
+    },
+    {
+      "ruleId": "spring-boot-to-azure-config-server-01000",
+      "dependency": "Spring Cloud Config",
+      "recommendation": "Azure App Configuration",
+      "rationale": "Azure App Configuration provides centralized, managed configuration with feature flags, replacing Spring Cloud Config Server with an Azure-native solution."
+    },
+    {
+      "ruleId": "sybase-ase-to-azure-database-01000",
+      "dependency": "Sybase ASE",
+      "recommendation": "Azure Database for PostgreSQL",
+      "rationale": "Azure Database for PostgreSQL provides a modern, fully managed database as a replacement for legacy Sybase ASE with lower operational costs."
+    },
+    {
+      "ruleId": "google-firestore-to-azure-cosmosdb-01000",
+      "dependency": "Google Firestore",
+      "recommendation": "Azure Cosmos DB",
+      "rationale": "Azure Cosmos DB provides globally distributed, multi-model database capabilities as a replacement for Google Firestore."
+    },
+    {
+      "ruleId": "google-cloud-bigtable-to-azure-cosmosdb-01000",
+      "dependency": "Google Cloud Bigtable",
+      "recommendation": "Azure Cosmos DB",
+      "rationale": "Azure Cosmos DB provides a globally distributed, multi-model database with wide-column support as a replacement for Google Cloud Bigtable."
+    },
+    {
+      "ruleId": "google-cloud-spanner-to-azure-postgresql-01000",
+      "dependency": "Google Cloud Spanner",
+      "recommendation": "Azure Database for PostgreSQL",
+      "rationale": "Azure Database for PostgreSQL provides a fully managed relational database as a replacement for Google Cloud Spanner."
+    },
+    {
+      "ruleId": "apache-pulsar-to-azure-eventhubs-01000",
+      "dependency": "Apache Pulsar",
+      "recommendation": "Azure Event Hubs",
+      "rationale": "Azure Event Hubs provides a fully managed event streaming platform, replacing Apache Pulsar with Azure-native integration and auto-scaling."
+    },
+    {
+      "ruleId": "ibm-db2-to-azure-postgresql-01000",
+      "dependency": "IBM DB2",
+      "recommendation": "Azure Database for PostgreSQL",
+      "rationale": "Azure Database for PostgreSQL provides a modern, open-source alternative to IBM DB2 with lower licensing costs and Azure-native integration."
+    },
+    {
+      "ruleId": "firebird-to-azure-postgresql-01000",
+      "dependency": "Firebird",
+      "recommendation": "Azure Database for PostgreSQL",
+      "rationale": "Azure Database for PostgreSQL provides a fully managed, enterprise-grade database as a replacement for Firebird."
+    },
+    {
+      "ruleId": "sqlite-to-azure-postgresql-01000",
+      "dependency": "SQLite",
+      "recommendation": "Azure Database for PostgreSQL",
+      "rationale": "Azure Database for PostgreSQL provides a fully managed, scalable database for production workloads, replacing embedded SQLite."
+    },
+    {
+      "ruleId": "google-cloud-functions-to-azure-functions-01000",
+      "dependency": "Google Cloud Functions",
+      "recommendation": "Azure Functions",
+      "rationale": "Azure Functions provides serverless compute with Azure-native integration, replacing Google Cloud Functions for event-driven workloads."
+    },
+    {
+      "ruleId": "aws-lambda-to-azure-functions-01000",
+      "dependency": "AWS Lambda",
+      "recommendation": "Azure Functions",
+      "rationale": "Azure Functions provides serverless compute with Azure-native integration and managed identity, replacing AWS Lambda."
+    },
+    {
+      "ruleId": "quartz-scheduler-to-azure-functions-01000",
+      "dependency": "Quartz Scheduler",
+      "recommendation": "Azure Functions (Timer Trigger)",
+      "rationale": "Azure Functions with timer triggers provides serverless, managed task scheduling, replacing Quartz Scheduler infrastructure overhead."
+    },
+    {
+      "ruleId": "spring-batch-to-azure-durable-functions-01000",
+      "dependency": "Spring Batch",
+      "recommendation": "Azure Durable Functions",
+      "rationale": "Azure Durable Functions provides serverless workflow orchestration, replacing Spring Batch with managed, scalable batch processing."
+    },
+    {
+      "ruleId": "google-cloud-storage-to-azure-blob-storage-01000",
+      "dependency": "Google Cloud Storage",
+      "recommendation": "Azure Blob Storage",
+      "rationale": "Azure Blob Storage provides scalable object storage with Azure-native integration, replacing Google Cloud Storage."
+    },
+    {
+      "ruleId": "amazon-sns-to-azure-servicebus-01000",
+      "dependency": "Amazon SNS",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus provides pub/sub messaging with topics and subscriptions, replacing Amazon SNS for Azure deployments."
+    },
+    {
+      "ruleId": "tibco-ems-jms-to-azure-servicebus-jms-01000",
+      "dependency": "TIBCO EMS (JMS)",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus provides JMS API support via AMQP, replacing TIBCO EMS with a fully managed messaging service."
+    },
+    {
+      "ruleId": "solace-pubsubplus-to-azure-servicebus-01000",
+      "dependency": "Solace PubSub+",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus provides enterprise messaging with advanced routing, replacing Solace PubSub+ with an Azure-native solution."
+    },
+    {
+      "ruleId": "amazon-kinesis-to-azure-eventhubs-01000",
+      "dependency": "Amazon Kinesis",
+      "recommendation": "Azure Event Hubs",
+      "rationale": "Azure Event Hubs provides high-throughput event streaming with Kafka API compatibility, replacing Amazon Kinesis for Azure deployments."
+    }
+  ]
+}

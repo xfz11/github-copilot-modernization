@@ -1,0 +1,148 @@
+{
+  "recommendations": [
+    {
+      "ruleId": "Database.0101",
+      "dependency": "AWS S3 Storage",
+      "recommendation": "Azure Blob Storage",
+      "rationale": "Azure Blob Storage provides a scalable, secure alternative to AWS S3 for object storage with native Azure integration and managed identity support."
+    },
+    {
+      "ruleId": "Database.0106",
+      "dependency": "Google Cloud Storage",
+      "recommendation": "Azure Blob Storage",
+      "rationale": "Azure Blob Storage offers equivalent capabilities to Google Cloud Storage with seamless Azure ecosystem integration."
+    },
+    {
+      "ruleId": "Identity.0002",
+      "dependency": "Windows AD",
+      "recommendation": "Microsoft Entra ID",
+      "rationale": "Microsoft Entra ID provides cloud-native identity and access management, replacing on-premises Windows AD with modern authentication protocols."
+    },
+    {
+      "ruleId": "Security.0102",
+      "dependency": "AWS Secrets Manager",
+      "recommendation": "Azure Key Vault",
+      "rationale": "Azure Key Vault provides centralized secrets management with managed identity support, replacing AWS Secrets Manager for Azure deployments."
+    },
+    {
+      "ruleId": "Security.0103",
+      "dependency": "Local Certificates",
+      "recommendation": "Azure Key Vault",
+      "rationale": "Azure Key Vault enables secure certificate lifecycle management with automated rotation and managed identity authentication."
+    },
+    {
+      "ruleId": "Database.0104",
+      "dependency": "MinIO",
+      "recommendation": "Azure Blob Storage",
+      "rationale": "Azure Blob Storage replaces MinIO with a fully managed, scalable object storage service with enterprise-grade security."
+    },
+    {
+      "ruleId": "Database.0002",
+      "dependency": "SQL Server",
+      "recommendation": "Azure SQL Database",
+      "rationale": "Azure SQL Database provides a fully managed SQL Server experience with built-in high availability, automatic backups, and managed identity authentication."
+    },
+    {
+      "ruleId": "Database.0102",
+      "dependency": "Oracle Database",
+      "recommendation": "Azure Database for PostgreSQL",
+      "rationale": "Azure Database for PostgreSQL is a fully managed open-source database that serves as a modern replacement for Oracle with lower licensing costs."
+    },
+    {
+      "ruleId": "Database.0103",
+      "dependency": "IBM DB2",
+      "recommendation": "Azure Database for PostgreSQL",
+      "rationale": "Azure Database for PostgreSQL offers a modern, fully managed alternative to DB2 with open-source flexibility and Azure-native integration."
+    },
+    {
+      "ruleId": "Connection.0001",
+      "dependency": "Plaintext Credentials",
+      "recommendation": "Azure Key Vault with Managed Identity",
+      "rationale": "Storing credentials in Azure Key Vault with managed identity eliminates plaintext secrets from code and configuration, improving security posture."
+    },
+    {
+      "ruleId": "Security.0002",
+      "dependency": "Plaintext Credentials",
+      "recommendation": "Azure Key Vault with Managed Identity",
+      "rationale": "Storing credentials in Azure Key Vault with managed identity eliminates plaintext secrets from code and configuration, improving security posture."
+    },
+    {
+      "ruleId": "Security.0003",
+      "dependency": "Plaintext Credentials",
+      "recommendation": "Azure Key Vault with Managed Identity",
+      "rationale": "Storing credentials in Azure Key Vault with managed identity eliminates plaintext secrets from code and configuration, improving security posture."
+    },
+    {
+      "ruleId": "Security.0004",
+      "dependency": "Plaintext Credentials",
+      "recommendation": "Azure Key Vault with Managed Identity",
+      "rationale": "Storing credentials in Azure Key Vault with managed identity eliminates plaintext secrets from code and configuration, improving security posture."
+    },
+    {
+      "ruleId": "Local.0002",
+      "dependency": "Local File System",
+      "recommendation": "Azure Blob Storage",
+      "rationale": "Azure Blob Storage replaces local file system dependencies with scalable, geo-redundant cloud storage accessible from any Azure service."
+    },
+    {
+      "ruleId": "Scale.0001",
+      "dependency": "Local File System",
+      "recommendation": "Azure Blob Storage",
+      "rationale": "Azure Blob Storage replaces local file system dependencies with scalable, geo-redundant cloud storage accessible from any Azure service."
+    },
+    {
+      "ruleId": "Local.0004",
+      "dependency": "Local File Logging",
+      "recommendation": "OpenTelemetry with Application Insights",
+      "rationale": "OpenTelemetry with Application Insights provides centralized, structured logging with distributed tracing and cloud-native observability."
+    },
+    {
+      "ruleId": "Queue.0001",
+      "dependency": "RabbitMQ",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus is a fully managed enterprise message broker that replaces RabbitMQ with built-in dead-letter queues, sessions, and managed identity support."
+    },
+    {
+      "ruleId": "Queue.0003",
+      "dependency": "MSMQ",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus replaces MSMQ with a cloud-native, fully managed messaging service that supports queues, topics, and subscriptions."
+    },
+    {
+      "ruleId": "Queue.0102",
+      "dependency": "AWS SQS",
+      "recommendation": "Azure Service Bus",
+      "rationale": "Azure Service Bus replaces AWS SQS with advanced messaging features including sessions, transactions, and dead-letter queues."
+    },
+    {
+      "ruleId": "SMTP.0001",
+      "dependency": "SMTP Email",
+      "recommendation": "Azure Communication Services Email",
+      "rationale": "Azure Communication Services Email provides scalable, reliable email delivery with built-in tracking and Azure-native integration, replacing traditional SMTP."
+    },
+    {
+      "ruleId": "Local.0014",
+      "dependency": "Windows Event Log",
+      "recommendation": "OpenTelemetry with Application Insights",
+      "rationale": "OpenTelemetry with Application Insights replaces Windows Event Log with cloud-native, cross-platform observability and Azure Monitor integration."
+    },
+    {
+      "ruleId": "Logging.0102",
+      "dependency": "Serilog",
+      "recommendation": "OpenTelemetry with Application Insights",
+      "rationale": "OpenTelemetry provides standardized observability with unified telemetry, replacing Serilog-specific logging with vendor-neutral cloud-native instrumentation."
+    },
+    {
+      "ruleId": "Logging.0103",
+      "dependency": "Log4Net",
+      "recommendation": "OpenTelemetry with Application Insights",
+      "rationale": "OpenTelemetry replaces Log4Net with a modern, high-performance observability framework and seamless Azure Monitor integration."
+    },
+    {
+      "ruleId": "Cache.0001",
+      "dependency": "Local Cache",
+      "recommendation": "Azure Cache for Redis",
+      "rationale": "Azure Cache for Redis provides distributed caching with high availability and managed identity, replacing in-process local caches that prevent horizontal scaling."
+    }
+  ]
+}
